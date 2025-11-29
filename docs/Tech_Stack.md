@@ -14,12 +14,15 @@ The **Trading Bot PRO** is built using a modern, robust, and data-centric techno
 
 ## Machine Learning & AI
 *   **TensorFlow / Keras**: Used for building and training Deep Learning models (LSTM, CNN).
+*   **Ollama**: Local LLM runner for efficient, private inference.
+*   **Llama 3.2 (1B)**: Lightweight Large Language Model used for sentiment analysis.
 *   **Scikit-learn**: Used for traditional ML algorithms, data preprocessing, and metrics.
 
 ## Infrastructure & Tools
 *   **Docker**: Containerization for consistent deployment across different environments.
 *   **Git**: Version control.
 *   **YAML**: Configuration management.
+*   **Requests**: HTTP library for communicating with the Ollama API.
 *   **Logging**: Built-in Python logging module for comprehensive system tracing.
 
 ## Exchange Connectivity

@@ -12,6 +12,11 @@
 *   **Position Sizing**: Calculates the exact amount to buy/sell based on account equity and risk tolerance.
 *   **Daily Loss Limit**: Automatically stops trading if a predefined loss threshold is reached for the day.
 
+## 🧠 AI & Sentiment Analysis
+*   **Local LLM Integration**: Powered by **Ollama** running **Llama 3.2 (1B)** for privacy-focused, offline inference.
+*   **News Sentiment**: Analyzes financial headlines in real-time to gauge market mood (Positive/Negative/Neutral).
+*   **Few-Shot Prompting**: Uses advanced prompting techniques to ensure high accuracy in financial context classification.
+
 ## 📊 Analytics & Reporting
 *   **Real-time Dashboard**: (Optional web interface) Displays current positions, open orders, and account balance.
 *   **Performance Logging**: Detailed logs of every decision made by the bot for backtesting and auditing.
