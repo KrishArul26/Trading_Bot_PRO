@@ -103,13 +103,13 @@ You can link directly to these pages from your main GitHub `README.md` to presen
 
 ```mermaid
 graph TD
-    User[Trader / Reviewer] -->|Reads| Docs[Project Documentation]
-    Docs --> Arch[Architecture & Data Flow]
-    Docs --> Feat[Features & Use-Cases]
-    Docs --> Strat[Strategies & Models]
-    Docs --> Stack[Tech Stack & Tools]
+    User["Trader / Reviewer"] -->|Reads| Docs["Project Documentation"]
+    Docs --> Arch["Architecture & Data Flow"]
+    Docs --> Feat["Features & Use-Cases"]
+    Docs --> Strat["Strategies & Models"]
+    Docs --> Stack["Tech Stack & Tools"]
 
-    Arch --> Impl[Private Implementation (Code)]
+    Arch --> Impl["Private Implementation - Code"]
     Feat --> Impl
     Strat --> Impl
     Stack --> Impl
