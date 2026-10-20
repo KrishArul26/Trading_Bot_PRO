@@ -4,13 +4,11 @@
 
 ## 🤖 Automated Trading
 *   **24/7 Operation**: Runs continuously on a server, never missing a market move.
-*   **Multi-Pair Support**: Capable of trading multiple assets (Crypto, Stocks, Forex) simultaneously.
-*   **Latency Optimization**: Optimized code to ensure minimal delay between signal generation and order execution.
+*   **Multi-Pair Support**: Monitors and trades many Forex pairs simultaneously through the OANDA broker API.
 
 ## 🛡️ Risk Management
-*   **Dynamic Stop-Loss**: Automatically adjusts stop-loss levels as the price moves in favor of the trade (Trailing Stop).
+*   **Stop-Loss & Take-Profit**: Every trade is placed with a stop-loss and take-profit level.
 *   **Position Sizing**: Calculates the exact amount to buy/sell based on account equity and risk tolerance.
-*   **Daily Loss Limit**: Automatically stops trading if a predefined loss threshold is reached for the day.
 
 ## 🧠 AI & Sentiment Analysis
 *   **Local LLM Integration**: Powered by **Ollama** running **Llama 3.2 (1B)** for privacy-focused, offline inference.
@@ -20,10 +18,7 @@
 ## 📊 Analytics & Reporting
 *   **Real-time Dashboard**: (Optional web interface) Displays current positions, open orders, and account balance.
 *   **Performance Logging**: Detailed logs of every decision made by the bot for backtesting and auditing.
-*   **Notification System**: Sends alerts via Telegram/Discord/Email for:
-    *   Trade Execution
-    *   Significant Market Movements
-    *   System Errors
+*   **Notification System**: Sends Telegram alerts for trade activity.
 
 ## 🔧 Configuration
 *   **YAML-based Config**: Easy-to-read configuration file to adjust:
@@ -34,4 +29,4 @@
 
 ## 🧪 Backtesting
 *   **Historical Simulation**: Run strategies against historical data to verify performance before going live.
-*   **Metrics**: Generates reports including Sharpe Ratio, Max Drawdown, Win Rate, and Profit Factor.
+*   **Metrics**: Generates reports including Max Drawdown, Win Rate, and Profit Factor.

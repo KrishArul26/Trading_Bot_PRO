@@ -19,7 +19,7 @@ The system operates as a **24/7 autonomous trading agent** that:
   - Candlestick pattern recognition
   - Deep learning models (LSTM, CNN) for price forecasting
   - LLM-powered sentiment analysis of financial news
-- **Manages risk dynamically** with position sizing, trailing stop-loss, take-profit levels, and daily loss limits
+- **Manages risk** with position sizing and a stop-loss and take-profit level on every trade
 - **Provides real-time monitoring** through a React-based web dashboard and Flask REST API
 - **Learns and adapts** by continuously training ML models on new market data and adjusting strategy parameters
 
@@ -81,7 +81,7 @@ This `docs/` folder is designed so you can **showcase the project publicly** wit
 - **Multi-Strategy Engine** (trend, volatility, candlestick patterns, ML overlays).
 - **Deep Learning Pipelines** for time-series forecasting and regime detection.
 - **LLM-based Sentiment Agent** for news/headline analysis using a local model (Ollama).
-- **Risk-First Design** with position sizing, trailing stops, and daily loss limits.
+- **Risk-First Design** with position sizing and stop-loss / take-profit on every trade.
 - **Web Dashboard** for live monitoring of trades, PnL, and strategy status.
 
 ---

@@ -19,11 +19,10 @@ The **Trading Bot PRO** is built using a modern, robust, and data-centric techno
 *   **Scikit-learn**: Used for traditional ML algorithms, data preprocessing, and metrics.
 
 ## Infrastructure & Tools
-*   **Docker**: Containerization for consistent deployment across different environments.
 *   **Git**: Version control.
 *   **YAML**: Configuration management.
 *   **Requests**: HTTP library for communicating with the Ollama API.
 *   **Logging**: Built-in Python logging module for comprehensive system tracing.
 
-## Exchange Connectivity
-*   **CCXT** (Optional/Implied): A unified library to connect to over 100+ cryptocurrency exchanges using a standard API.
+## Broker Connectivity
+*   **OANDA v20 API**: Market data, account information and order execution for Forex pairs.

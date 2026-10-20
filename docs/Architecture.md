@@ -166,7 +166,7 @@ The **Risk Manager** enforces all capital protection rules:
 - Computes:
   - Position size using stop-loss distance and risk budget.
   - Final stop-loss and take-profit levels (fixed or ATR-based).
-- Handles **trade management** policies (e.g., trailing stop, breakeven logic).
+- Handles **trade management** policies (stop-loss and take-profit levels).
 
 ---
 
